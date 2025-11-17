@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>אבחון התיק הביטוחי | The Flow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <main id="quiz-container" class="quiz-container">
+
+        <div id="scene-start" class="scene active">
+            <h1 class="main-title">גלה את ציון הביטוח האמיתי שלך</h1>
+            <p class="subtitle">אבחון חכם ב-10 שאלות שיגלה לך אם אתה באמת מוגן.</p>
+            
+            <div class="lead-form">
+                <div class="form-group">
+                    <input type="text" id="fullName" name="fullName" placeholder=" " required>
+                    <label for="fullName">שם מלא</label>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder=" " required>
+                    <label for="phone">טלפון</label>
+                </div>
+                <button id="btn-start" class="btn-start">
+                    <span>התחל באבחון</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.2929 5.29289C13.6834 4.90237 14.3166 4.90237 14.7071 5.29289L20.7071 11.2929C21.0976 11.6834 21.0976 12.3166 20.7071 12.7071L14.7071 18.7071C14.3166 19.0976 13.6834 19.0976 13.2929 18.7071C12.9024 18.3166 12.9024 17.6834 13.2929 17.2929L17.5858 13H4C3.44772 13 3 12.5523 3 12C3 11.4477 3.44772 11 4 11H17.5858L13.2929 6.70711C12.9024 6.31658 12.9024 5.68342 13.2929 5.29289Z" fill="currentColor"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="scene-quiz" class="scene">
+            </div>
+
+        <div id="scene-result" class="scene">
+            </div>
+
+    </main>
+    
+    <div class="progress-bar-container">
+        <div id="progress-bar" class="progress-bar"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
